@@ -1,0 +1,124 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.d1{
+    width: 100%;
+    /* height: 50vh;s */
+    /* border: 2px solid red; */
+    padding: 15px;
+}
+
+.data{
+    width: 100%;
+    /* height: 30vh; */
+    /* border: 1px solid blue; */
+    padding: 15px;
+}
+p{
+    text-align: justify;
+}
+.parent{
+    width: 100%;
+    /* height: 50%; */
+    border: 10x solid black;
+}
+.box-1{
+    width: 100%;
+    height: 150px;
+    /* background-color: aqua; */
+    display: flex;
+}
+.box-2{
+    width: 100%;
+    height: 150px;
+    /* border: 1px solid red; */
+    display: flex;
+    /* background-color: blue; */
+}
+.child-a{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid  pink; */
+    /* background-color:lightseagreen; */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    h3{
+        color: blue;
+    }
+}
+.child-b{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid  pink; */
+    /* background-color: chartreuse; */
+        padding: 10px;
+ display: flex;
+    flex-direction: column;
+    justify-content: center;
+        h3{
+        color: blue;
+    }
+}
+.child-c{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid  pink; */
+    /* background-color: red; */
+        padding: 10px;
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+        h3{
+        color: blue;
+    }
+
+}
+.child-d{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid  pink; */
+    /* background-color:khaki; */
+        padding: 10px;
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    h3{
+        color: blue;
+    }
+}
+@media (min-width:768px) {
+    .img{
+        padding: 20px;
+        height: 600px;
+    }
+    .image{
+        height: 500px;
+    }
+   
+    .parent{
+        margin-top: 20px;
+    }
+    
+}
+@media(min-width:1024px) {
+
+.d1{
+   display: flex;
+   padding-top: 25px;
+   padding: 25px;
+}
+.img{
+   width: 60%;
+   height: 100%;
+}
+.data{
+    margin-top: 30px;
+ width: 40%;
+   height: 100%;
+}
+}
